@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মেসার্স এনামুল এন্টারপ্রাইজ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&family=Segoe+UI:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bangla">
+    <!-- Language Switch Button -->
+    <button class="language-switch" onclick="toggleLanguage()">
+        <i class="fas fa-language"></i>
+        <span>English</span>
+    </button>
+
+    <!-- Animated background particles -->
+    <div class="particles"></div>
+    
+    <!-- Floating elements -->
+    <div class="floating-elements">
+        <div class="floating-element" style="top: 10%; animation-delay: 0s;">🥬</div>
+        <div class="floating-element" style="top: 30%; animation-delay: 2s;">🍅</div>
+        <div class="floating-element" style="top: 50%; animation-delay: 4s;">🌶️</div>
+        <div class="floating-element" style="top: 70%; animation-delay: 6s;">🥕</div>
+        <div class="floating-element" style="top: 90%; animation-delay: 8s;">🧄</div>
+    </div>
+
+    <div class="vcard-container">
+        <div class="vcard">
+            <div class="header">
+                <div class="logo-container">
+                    <img src="media/logo.png" alt="logo" class="logo">
+                </div>
+                <div class="company-name" data-bn="মেসার্স এনামুল এন্টারপ্রাইজ" data-en="M/S ANAMUL ENTERPRISE">মেসার্স এনামুল এন্টারপ্রাইজ</div>
+                <div class="tagline" data-bn="আপনার দৈনন্দিন তাজা খাবারের সঙ্গী" data-en="Your Daily Fresh Food Partner">আপনার দৈনন্দিন তাজা খাবারের সঙ্গী</div>
+            </div>
+            
+            <div class="content">
+                <div class="business-type">
+                    <h3 data-bn="প্রিমিয়াম পাইকারি মুদি দোকান" data-en="Premium Wholesale Grocery Shop">প্রিমিয়াম পাইকারি মুদি দোকান</h3>
+                    <p data-bn="✨ তাজা • প্রিমিয়াম মানসম্পন্ন • বিশ্বস্ত সরবরাহ ✨" data-en="✨ Fresh • Premium Quality • Trusted Supply ✨">✨ তাজা • প্রিমিয়াম মানসম্পন্ন • বিশ্বস্ত সরবরাহ ✨</p>
+                </div>
+                
+                <div class="contact-info">
+                    <h3 class="section-title" data-bn="যোগাযোগ তথ্য" data-en="CONTACT INFORMATION">যোগাযোগ তথ্য</h3>
+                    
+                    <div class="contact-item" onclick="callBusiness()">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <div class="contact-label" data-bn="মোবাইল / হোয়াটসঅ্যাপ" data-en="MOBILE / WHATSAPP">মোবাইল / হোয়াটসঅ্যাপ</div>
+                            <div class="contact-value">+880 1937-671418</div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" onclick="emailBusiness()">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <div class="contact-label" data-bn="ইমেইল ঠিকানা" data-en="EMAIL ADDRESS">ইমেইল ঠিকানা</div>
+                            <div class="contact-value">anamulahsanp30@gmail.com</div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" onclick="openMaps()">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <div class="contact-label" data-bn="ব্যবসার ঠিকানা" data-en="BUSINESS LOCATION">ব্যবসার ঠিকানা</div>
+                            <div class="contact-value" data-bn="মধুপুর স্কুল রোড, রতনপুর, রামগঞ্জ<br>লক্ষ্মীপুর" data-en="Modhupur School Road, Ratanpur, Ramganj<br>Lakshmipur">মধুপুর স্কুল রোড, রতনপুর, রামগঞ্জ<br>লক্ষ্মীপুর</div>
+                        </div>
+                    </div>
+                    
+                    <!-- <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div class="contact-details">
+                            <div class="contact-label" data-bn="ব্যবসার সময়" data-en="BUSINESS HOURS">ব্যবসার সময়</div>
+                            <div class="contact-value" data-bn="সোম-শনি: সকাল ৬:০০ - রাত ৮:০০<br>রবিবার: সকাল ৭:০০ - সন্ধ্যা ৬:০০" data-en="Mon-Sat: 6:00 AM - 8:00 PM<br>Sunday: 7:00 AM - 6:00 PM">সোম-শনি: সকাল ৬:০০ - রাত ৮:০০<br>রবিবার: সকাল ৭:০০ - সন্ধ্যা ৬:০০</div>
+                        </div>
+                    </div> -->
+                </div>
+                
+                <!-- New Products Section -->
+                <div class="products">
+                    <h3 class="section-title" data-bn="আমাদের পণ্য সমূহ" data-en="OUR PRODUCTS">আমাদের পণ্য সমূহ</h3>
+                    <div class="products-grid">
+                        <div class="product-item">
+                            <div class="product-icon">🛢️</div>
+                            <div class="product-name" data-bn="সয়াবিন তেল" data-en="Soybean Oil">সয়াবিন তেল</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🛢️</div>
+                            <div class="product-name" data-bn="সরিষার তেল" data-en="Mustard Oil">সরিষার তেল</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🌾</div>
+                            <div class="product-name" data-bn="আটা-ময়দা সুজি" data-en="Flour & Semolina">আটা-ময়দা সুজি</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🌾</div>
+                            <div class="product-name" data-bn="লাল আটা" data-en="Whole Wheat Flour">লাল আটা</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🥣</div>
+                            <div class="product-name" data-bn="মসুরের ডাল" data-en="Lentils">মসুরের ডাল</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🌶️</div>
+                            <div class="product-name" data-bn="মসলা" data-en="Spices">মসলা</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🍚</div>
+                            <div class="product-name" data-bn="মিনিকেট চাল" data-en="Miniket Rice">মিনিকেট চাল</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🧂</div>
+                            <div class="product-name" data-bn="লবণ" data-en="Salt">লবণ</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🌶️</div>
+                            <div class="product-name" data-bn="হলুদের গুঁড়া" data-en="Turmeric Powder">হলুদের গুঁড়া</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🌶️</div>
+                            <div class="product-name" data-bn="মরিচের গুঁড়া" data-en="Chili Powder">মরিচের গুঁড়া</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🍚</div>
+                            <div class="product-name" data-bn="চিনি গুড়া চাউল" data-en="Chinigura Rice">চিনি গুড়া চাউল</div>
+                        </div>
+                        <div class="product-item">
+                            <div class="product-icon">🍚</div>
+                            <div class="product-name" data-bn="চাল" data-en="Rice">চাল</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specialties">
+                    <h4 data-bn="🌟 আমাদের প্রিমিয়াম বিশেষত্ব" data-en="🌟 Our Premium Specialties">🌟 আমাদের প্রিমিয়াম বিশেষত্ব</h4>
+                    <div class="specialty-tags">
+                        <span class="tag" data-bn="🌶️ জৈব মশলা" data-en="🌶️ Organic Spices">🌶️ জৈব মশলা</span>
+                        <span class="tag" data-bn="🌾 মানসম্পন্ন পণ্য" data-en="🌾 Quality Products">🌾 মানসম্পন্ন পণ্য</span>
+                        <span class="tag" data-bn="📦 বাল্ক অর্ডার" data-en="📦 Bulk Orders">📦 বাল্ক অর্ডার</span>
+                        <span class="tag" data-bn="🚚 দ্রুত ডেলিভারি" data-en="🚚 Fast Delivery">🚚 দ্রুত ডেলিভারি</span>
+                        <span class="tag" data-bn="💯 মান নিশ্চিত" data-en="💯 Quality Assured">💯 মান নিশ্চিত</span>
+                    </div>
+                </div>
+                
+                <div class="actions">
+                    <button class="btn btn-primary" onclick="callBusiness()">
+                        <i class="fas fa-phone"></i>
+                        <span data-bn="এখনই কল করুন" data-en="Call Now">এখনই কল করুন</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="sendWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                        <span data-bn="হোয়াটসঅ্যাপ" data-en="WhatsApp">হোয়াটসঅ্যাপ</span>
+                    </button>
+                </div>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <div class="social-icon facebook" onclick="openFacebook()">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <div class="social-icon whatsapp" onclick="sendWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <!-- <div class="social-icon linkedin" onclick="openLinkedIn()">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div> -->
+                </div>
+            </div>
+            
+            <div class="footer">
+                <div id="copyright"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentLanguage = 'bangla';
+
+        const year = new Date().getFullYear();
+        document.getElementById("copyright").innerHTML = 
+        `© ${year} M/S Anamul Enterprise - All Rights Reserved`;
+
+        // Language content
+        const content = {
+            bangla: {
+                switchButton: 'English',
+                title: 'মেসার্স এনামুল এন্টারপ্রাইজ',
+                notifications: {
+                    call: 'কল করা হচ্ছে...',
+                    email: 'ইমেইল অ্যাপ খোলা হচ্ছে...',
+                    whatsapp: 'হোয়াটসঅ্যাপ খোলা হচ্ছে...',
+                    map: 'ম্যাপ অ্যাপ খোলা হচ্ছে...',
+                    facebook: 'ফেসবুক পেজ খোলা হচ্ছে...',
+                    linkedin: 'লিঙ্কডইন প্রোফাইল খোলা হচ্ছে...'
+                }
+            },
+            english: {
+                switchButton: 'বাংলা',
+                title: 'M/S Anamul Enterprise',
+                notifications: {
+                    call: 'Making call...',
+                    email: 'Opening email app...',
+                    whatsapp: 'Opening WhatsApp...',
+                    map: 'Opening maps...',
+                    facebook: 'Opening Facebook page...',
+                    linkedin: 'Opening LinkedIn profile...'
+                }
+            }
+        };
+
+        // Show notification function
+        function showNotification(message) {
+            // Remove existing notification
+            const existingNotification = document.querySelector('.notification');
+            if (existingNotification) {
+                existingNotification.remove();
+            }
+            
+            // Create new notification
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.innerHTML = `<i class="fas fa-info-circle"></i> ${message}`;
+            document.body.appendChild(notification);
+            
+            // Show notification
+            setTimeout(() => notification.classList.add('show'), 100);
+            
+            // Hide notification after 3 seconds
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+
+        // Toggle language function
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'bangla' ? 'english' : 'bangla';
+            
+            const body = document.body;
+            const switchBtn = document.querySelector('.language-switch');
+            const htmlTag = document.documentElement;
+            
+            // Update body class and language
+            if (currentLanguage === 'bangla') {
+                body.className = 'bangla';
+                htmlTag.lang = 'bn';
+                document.title = content.bangla.title;
+            } else {
+                body.className = 'english';
+                htmlTag.lang = 'en';
+                document.title = content.english.title;
+            }
+            
+            // Update switch button text
+            switchBtn.querySelector('span').textContent = content[currentLanguage].switchButton;
+            
+            // Update all elements with data attributes
+            const elements = document.querySelectorAll('[data-bn][data-en]');
+            elements.forEach(element => {
+                const bnText = element.getAttribute('data-bn');
+                const enText = element.getAttribute('data-en');
+                
+                if (currentLanguage === 'bangla') {
+                    element.innerHTML = bnText;
+                } else {
+                    element.innerHTML = enText;
+                }
+            });
+        }
+
+        // Create animated particles
+        function createParticles() {
+            const particles = document.querySelector('.particles');
+            for (let i = 0; i < 50; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 6 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 4) + 's';
+                particles.appendChild(particle);
+            }
+        }
+
+        // Enhanced contact functions
+        function callBusiness() {
+            const phoneNumber = '+8801937671418';
+            showNotification(content[currentLanguage].notifications.call);
+            setTimeout(() => {
+                window.location.href = 'tel:' + phoneNumber;
+            }, 1000);
+        }
+
+        function emailBusiness() {
+            const subject = currentLanguage === 'bangla' ? 
+                'ব্যবসার জিজ্ঞাসা - এনামুল এন্টারপ্রাইজ' : 
+                'Business Inquiry - Anamul Enterprise';
+            const body = currentLanguage === 'bangla' ? 
+                'হ্যালো,\n\nআমি আপনার পাইকারি মুদি সেবা সম্পর্কে আরও জানতে চাই। অনুগ্রহ করে আমার সাথে যোগাযোগ করুন।\n\nধন্যবাদ।' : 
+                'Hello,\n\nI would like to know more about your wholesale grocery services. Please contact me at your earliest convenience.\n\nThank you.';
+            
+            showNotification(content[currentLanguage].notifications.email);
+            setTimeout(() => {
+                window.location.href = `mailto:anamulahsanp30@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            }, 1000);
+        }
+
+        function sendWhatsApp() {
+            const phoneNumber = '8801937671418';
+            const message = currentLanguage === 'bangla' ? 
+                'হ্যালো! আমি আপনার পাইকারি মুদি সেবা সম্পর্কে জানতে চাই। আপনার প্রিমিয়াম পণ্যের তালিকা এবং দাম জানাতে পারবেন?' : 
+                'Hello! I am interested in your wholesale grocery services. Can you please share your premium product list and pricing?';
+            
+            showNotification(content[currentLanguage].notifications.whatsapp);
+            setTimeout(() => {
+                window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
+            }, 1000);
+        }
+
+        function openMaps() {
+            const address = 'Modhupur School Road, Ratanpur, Ramganj, Lakshmipur, Bangladesh';
+            showNotification(content[currentLanguage].notifications.map);
+            setTimeout(() => {
+                // Try Google Maps first, then fallback to Apple Maps on iOS
+                const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+                const appleMapsUrl = `https://maps.apple.com/?q=${encodeURIComponent(address)}`;
+                
+                // Detect if user is on iOS
+                const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+                
+                if (isIOS) {
+                    window.open(appleMapsUrl, '_blank');
+                } else {
+                    window.open(googleMapsUrl, '_blank');
+                }
+            }, 1000);
+        }
+
+        function openFacebook() {
+            showNotification(content[currentLanguage].notifications.facebook);
+            setTimeout(() => {
+                // Replace with actual Facebook page URL
+                window.open('https://www.facebook.com/anamulahsanrubel', '_blank');
+            }, 1000);
+        }
+
+        function openLinkedIn() {
+            showNotification(content[currentLanguage].notifications.linkedin);
+            setTimeout(() => {
+                // Replace with actual LinkedIn profile URL
+                window.open('https://www.linkedin.com/company/anamul-enterprise', '_blank');
+            }, 1000);
+        }
+
+        // Add some interactivity to tags
+        function addTagInteractivity() {
+            const tags = document.querySelectorAll('.tag');
+            tags.forEach(tag => {
+                tag.addEventListener('click', function() {
+                    // Create a ripple effect
+                    const ripple = document.createElement('span');
+                    ripple.style.position = 'absolute';
+                    ripple.style.borderRadius = '50%';
+                    ripple.style.background = 'rgba(255,255,255,0.6)';
+                    ripple.style.transform = 'scale(0)';
+                    ripple.style.animation = 'ripple 0.6s linear';
+                    ripple.style.left = '50%';
+                    ripple.style.top = '50%';
+                    ripple.style.width = '20px';
+                    ripple.style.height = '20px';
+                    ripple.style.marginLeft = '-10px';
+                    ripple.style.marginTop = '-10px';
+                    
+                    this.style.position = 'relative';
+                    this.appendChild(ripple);
+                    
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                });
+            });
+        }
+
+        // Add ripple effect keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Initialize everything when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            addTagInteractivity();
+            
+            // Add smooth scroll behavior
+            document.documentElement.style.scrollBehavior = 'smooth';
+            
+            // Add keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'l' || e.key === 'L') {
+                    toggleLanguage();
+                } else if (e.key === 'c' || e.key === 'C') {
+                    callBusiness();
+                } else if (e.key === 'w' || e.key === 'W') {
+                    sendWhatsApp();
+                } else if (e.key === 'e' || e.key === 'E') {
+                    emailBusiness();
+                } else if (e.key === 'm' || e.key === 'M') {
+                    openMaps();
+                }
+            });
+
+            // Add touch gestures for mobile
+            let touchStartX = 0;
+            let touchEndX = 0;
+            
+            document.addEventListener('touchstart', function(e) {
+                touchStartX = e.changedTouches[0].screenX;
+            });
+            
+            document.addEventListener('touchend', function(e) {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            });
+            
+            function handleSwipe() {
+                const swipeThreshold = 50;
+                const diff = touchStartX - touchEndX;
+                
+                if (Math.abs(diff) > swipeThreshold) {
+                    // Swipe left or right to toggle language
+                    toggleLanguage();
+                }
+            }
+
+            // Add loading animation completion
+            setTimeout(() => {
+                document.body.classList.add('loaded');
+            }, 500);
+        });
+
+        // Add some Easter eggs
+        let clickCount = 0;
+        document.querySelector('.logo-container').addEventListener('click', function() {
+            clickCount++;
+            if (clickCount >= 5) {
+                this.style.animation = 'spin 2s linear';
+                setTimeout(() => {
+                    this.style.animation = '';
+                    clickCount = 0;
+                }, 2000);
+            }
+        });
+
+        // Add CSS for spin animation
+        const spinStyle = document.createElement('style');
+        spinStyle.textContent = `
+            @keyframes spin {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+        `;
+        document.head.appendChild(spinStyle);
+    </script>
+</body>
+</html>
